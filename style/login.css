@@ -1,0 +1,189 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+body::-webkit-scrollbar {
+    width: 7px; 
+    border-radius: 7px; 
+    background-color: rgb(240, 242, 245);
+
+  }
+  
+  body::-webkit-scrollbar:hover {
+    width: 7px; 
+    border-radius: 7px; 
+    background-color: rgb(241, 243, 246);
+  }
+  body::-webkit-scrollbar-thumb{
+    background-color: #888; 
+    border-radius: 7px;
+  }
+
+
+        /* image */
+
+
+div.image {
+    width: 50%;
+    float: left;
+    overflow: hidden;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+div.image img.bounce {
+    width: 40%;
+    display: block;
+    margin: 0;
+    animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+}
+
+            /* content/body */
+
+
+div.content {
+    width: 40%;
+    float: left;
+    overflow: none;
+    position: relative;
+    left: 5%;
+    height: 400px;
+    top: 50px;
+}
+
+div.content img {
+    width: 100px;
+}
+div.content header h1 {
+    color: #181E22;
+    font-weight: bolder;
+}
+div.content header p {
+    color: #1E1E1ECC;
+    font-size: small;
+    position: relative;
+    top: 0px;
+    font-weight: bolder;
+}
+
+
+                /* form to fill */
+
+
+div.content form{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    line-height: 35px;
+}
+div.content form label{
+    font-size: small;
+    color: #1E1E1ECC;
+    font-weight: bolder;
+}
+div.content form input{
+    width: 100%;
+    height: 35px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(248, 249, 253);
+    margin-bottom: 15px;
+    font-weight: bolder;
+}
+div.content form button{
+    width: 100%;
+    height: 35px;
+    border: none;
+    background-color: #314FF6;
+    color: white;
+    border-radius: 8px;
+    transition: background-color 1s,transform 6s;
+    font-weight: bolder;
+
+}
+div.content form button:hover{
+    background-color: #082cfc;
+}
+div.content span.error-message{
+    font-size: small;
+    font-weight: bolder;
+    color: red;
+}
+
+
+            /* direct to google  */
+
+
+
+div.content h3{
+    text-align: center;
+    color: #1E1E1ECC;
+    font-size: small;
+}
+div.content button{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #314FF6;
+    background-color: white;
+    margin-bottom: 5px;
+    padding: 8px 0px;
+    transition: background-color 1s, color 1s, transform 6s;
+}
+div.content button:hover{
+    background-color: #314FF6;
+    color: white;
+}
+div.content button img{
+    width: 20px;
+}
+div.content button span{
+    position: relative;
+    top: -5px;
+    left: 10px;
+}
+
+
+
+
+
+
+footer{
+    width: 100%;
+    overflow: hidden;
+    height: auto;
+}
+footer p{
+    text-align: center;
+    color: #1E1E1ECC;
+    font-size: small;
+}
+
+footer p a{
+    color: #314FF6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+@media screen and (max-width:900px){
+    div.image {display: none;}
+    div.content{width: 90%;}
+}
+@media screen and (max-width:450px){
+    body::-webkit-scrollbar {width: 0px;}
+}

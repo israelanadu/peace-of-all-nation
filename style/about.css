@@ -1,0 +1,569 @@
+* {
+    font-family: "Roboto", sans-serif;
+
+
+}
+
+body {
+    background-color: white;
+    transition: background-color 0.5s ease;
+}
+
+body::-webkit-scrollbar {
+    width: 7px;
+    border-radius: 7px;
+    background-color: rgb(240, 242, 245);
+}
+
+body::-webkit-scrollbar:hover {
+    width: 7px;
+    border-radius: 7px;
+    background-color: rgb(241, 243, 246);
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 7px;
+}
+
+
+
+
+header {
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+    text-align: center;
+    background-color: rgb(233, 233, 247);
+    list-style: none;
+}
+
+header img.bounce {
+    width: 40px;
+    display: inline-block;
+    animation: bounce 1s ease-in-out infinite;
+    margin-right: 30px;
+    position: relative;
+    top: 10px;
+    
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(3px);
+    }
+}
+
+header li {
+    display: inline-block;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.8);
+    width: auto;
+    height: auto;
+    padding: 10px 20px;
+    text-align: center;
+
+    transition: font-size 1s, color 1s, transform 4s;
+}
+
+header li:hover {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+
+
+                    /* linenext */
+
+
+div.body {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background-image: url(./image/Where\ is\ God\ When\ You\ Don\'t\ Feel\ Him_\ -\ Her\ View\ From\ Home.jpeg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+div.body div.content {
+    width: 100%;
+    height: 500px;
+    background-color: rgba(255, 255, 255, 0.7);
+    overflow: hidden;
+    text-align: center;
+
+}
+
+div.body div.content img.bounces {
+    width: 150px;
+    margin-top: 50px;
+    margin-bottom: 0px;
+    animation: bounces 1s ease-in-out infinite;
+}
+@keyframes bounces {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+}
+
+div.body div.content h1 {
+    width: 50%;
+    position: relative;
+    font-size: 60px;
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: bolder;
+    left: 25%;
+    overflow: hidden;
+}
+div.body div.content h1 span {
+    color: rgb(1, 61, 121);
+}
+
+
+/* line contact float */
+
+nav.contact{
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+    background-color: rgb(1, 61, 121);
+    box-shadow: 0px 5px 10px 0px rgba(60, 60, 60, 0.2);
+    position: sticky;
+    left: 93%;
+   top: 85%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    overflow: hidden;
+    z-index: 4;
+}
+nav.contact i.fa.fa{
+    font-size: xx-large;
+    margin: 0;
+}
+
+
+
+
+
+                    /* line memebers */
+
+
+
+
+div.members{
+    width: 100%;
+    height: 800px;
+    overflow: hidden;
+    /* border: 1px solid rgba(0, 0, 0, 0.2); */
+    border-radius: 20px;
+}
+div.members h2{
+    text-align: center;
+    width: 80%;
+    height: auto;
+    margin-top: 50px;
+    font-size: 40px;
+    font-weight: bolder;
+    position: relative;
+    left: 10%;
+    overflow: hidden;
+    color: rgba(1, 61, 121, 0.8);
+    
+}
+div.members p{
+    text-align: center;
+    width: 80%;
+    height: auto;
+    font-size: small;
+    font-weight: bolder;
+    position: relative;
+    left: 10%;
+    overflow: hidden;
+    color: rgba(0, 0, 0, 0.8);
+}
+div.members div.cover{
+    width: 100%;
+    height: 500px;
+    position: relative;
+}
+div.members div.cover div.container{
+    width: 50%;
+    height: 350px;
+    left: 25%;
+    top: 30px;
+    background-color: white ;
+    box-shadow: 9px 2px 20px 1px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    border-radius: 20px;
+    display: block;
+    position: absolute;
+    margin-top: 60px;
+    box-sizing: border-box;
+    transition: opacity 1s ease-in-out;
+}
+div.members div.cover div.container.active {
+    opacity: 1; /* Fully visible */
+    z-index: 2; /* Bring active container to the front */
+  }
+  
+  div.members div.cover div.container:not(.active) {
+    opacity: 0; /* Hidden */
+    z-index: 1; /* Keep behind active container */
+  }
+/* div.members div.cover div#one{
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+div.members div.cover div#two{
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+div.members div.cover div#three{
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+} */
+
+
+
+div.members div.cover div.container div.content{
+    position: relative;
+    left: 5%;
+    top: 30px;
+    width: 55%;
+    height: auto;
+    float: left;
+}
+div.members div.cover div.container div.content img{
+    width: 30px;
+    margin-top: 30px;
+}
+div.members div.container div.content p{
+    font-weight: bolder;
+    font-size: small;
+    color: #1E1E1ECC;
+    line-height: 23px;
+    margin-top: 30px;
+    text-align: left;
+    width: 100%;position: relative;
+    left: 0%;
+}
+
+div.members div.cover div.container div.content h3{
+    font-weight: bolder;
+    font-size: medium;
+    color: black;
+    margin-top: 20px;
+}
+div.members div.cover div.container div.image{
+    width: 35%;
+    float: left;
+    height: 340px;
+    position: relative;
+    left: 5%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+div.members div.cover div.container div.image div.img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+    /* position: relative;
+    left: 10%;
+    top: 60px; */
+    margin: 0;
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(51 , 63, 77);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    overflow: hidden;
+
+}
+div.members div.cover div.container div.image div.img img{
+    width: 100%;
+    margin: 0;
+}
+div.members div.cover div.container div.image div.img span{
+    font-size: 40px;
+    font-weight: normal;
+    color: rgb(49, 79, 243);
+    position: relative;
+    top: 15px;
+}
+div.members div.cover div.container div.image div.ima{
+    margin: 0;
+    width: 150px;
+    height: 40px;
+    position: absolute;
+    top: 260px;
+    float: none;
+}
+div.members div.cover div.container div.image div.ima img{
+    width: 25px;
+    float: left;
+    margin-right: 5px;
+}
+
+div.members nav{
+    width: 100%;
+    height: 20px;
+    position: relative;
+    top: 50px;
+    text-align: center;
+    margin-top: 50px;
+}
+div.members nav button{
+    width: 13px;
+    height: 13px;
+    background-color: rgb(217, 217, 217);
+    border: none;
+    border-radius: 20px;
+    position: relative;
+    left: 0%;
+    margin-right: 10px;
+}
+div.members nav button:nth-child(even){
+    background-color: rgb(1, 61, 121);
+}
+div.members nav button:hover{
+    background-color: rgb(1, 61, 121);
+}
+
+
+
+
+
+
+                /* line new */
+
+
+
+
+div.info{
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    background-color: rgb(1, 174, 238);
+}
+div.info section{
+    width: 33%;
+    height: auto;
+    float: left;
+}
+div.info section h2{
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    text-align: center;
+}
+div.info section p{
+    text-align: center;
+    font-weight: bolder;
+    font-size: small;
+    color: white;
+    position: relative;
+    top: -20px;
+}
+
+
+
+                        /* new line  */
+
+
+div.about{
+    width: 100%;
+    height: 600px;
+    /* overflow: hidden; */
+}
+div.about div.float{
+    width: 30%;
+    position: relative;
+    left: 5%;
+    float: left;
+    height: 550px;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0);
+    /* border: 1px solid red; */
+}
+div.about div.float h3{
+    font-size: 50px;
+    font-weight: bolder;
+    color: white;
+    text-align: center;
+    position: sticky;
+    top: 0px;
+}
+div.about div.float h3 span{
+    color: rgb(1, 174, 238);
+}
+div.about div.content{
+    width: 55%;
+    position: relative;
+    left: 10%;
+    float: left;
+    height: 550px;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0);
+}
+div.about div.content p{
+    color: white;
+    font-size: small;
+    font-weight: bolder;
+    line-height: 35px;
+}
+
+
+            /* next line */
+
+
+
+div.donate{
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    display: block;
+    
+}
+div.donate button{
+    width: 80%;
+    height: 200px;
+    overflow: hidden;
+    text-align: center;
+    background-color: rgb(1, 174, 238);
+    color: white;
+    border-radius: 100px;
+    border: none;
+    position: relative;
+    top: 100px;
+    font-size: 50px;
+    font-weight: bolder;
+    transition: width 0.5s ease-in-out;
+}
+
+
+
+
+footer{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    list-style: none;
+    /* justify-content: center;
+    align-items: center;
+    display: flex; */
+    text-align: center;
+   
+}
+footer img.bounces{
+    width: 200px; 
+    display: inline-block;
+    animation: bounces 1s ease-in-out infinite;
+}
+@keyframes bounces {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+}
+footer a{
+    margin-right: 5%;
+    text-decoration: none;
+}
+footer li{
+    
+    color: rgba(255, 255, 255, 0.8);
+    font-size: small;
+    font-weight: bolder;
+    display: inline-block;
+    position: relative;
+    left: 5%;
+    top: -75px;
+    margin-right: 5%;
+    text-decoration: none;
+}
+footer li:last-child{
+    margin-right: 0px;
+}
+footer p{
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    display: block;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(255, 255, 255, 0.8);
+    border-top: 2px solid rgba(255, 255, 255, 0.8);
+    margin-top: 50px;
+    padding: 10px 0px 0px;
+}
+footer p img{
+    width: 60px;
+    margin-left: 10px;
+}
+
+
+
+@media screen and (max-width:1100px){
+    div.members div.cover div.container{width: 70%;left: 15%;}
+    div.about div.float{width: 25%;}
+    div.about div.content{width: 65%;left: 5%;}
+}
+@media screen and (max-width:900px){
+     div.about div.float{width: 100%; float: none;height: auto;left: 0%;}
+    div.about div.content{width: 90%;left: 5%;margin-top: 0px;}
+}
+@media screen and (max-width:800px){
+    div.body div.content h1{width: 70%;left: 15%; }
+    div.members div.cover div.container{width: 80%;left: 10%;}
+    div.donate button{height: 150px;font-size: x-large;border-radius: 100px;top: 125px;}
+    footer li{display: block;position: relative;top: 20px;margin: 0px;left: 0px;line-height: 30px;}
+    footer img.bounces{top: 10px;}
+   
+}
+@media screen and (max-width:600px){
+    div.body div.content h1{width: 90%;left: 5%; font-size: 45px;}
+    header li {font-size: x-small;padding: 10px 10px;}
+    div.members div.cover div.container{width: 98%;left: 1%;}
+    div.members div.cover div.container div.content p{font-size: x-small;}
+    div.members h2{font-size: xx-large;}
+    div.members p{font-size: x-small;}
+    div.info section h2{font-size: x-large;margin-top: 40px;}
+    div.info section p{font-size: x-small;}
+    div.about div.float h3{font-size: x-large;}
+    div.about div.content p{font-size: x-small;}
+    div.donate button{height: 120px;font-size: x-large;border-radius: 100px;top: 140px;}
+}
+@media screen and (max-width:500px){    
+    div.donate{height: 400px;}
+    div.donate button{height: 100px;font-size: large;border-radius: 100px;top: 150px;}
+    body::-webkit-scrollbar { width: 0px;border-radius: 0px;background-color: rgba(0, 0, 0, 0);}
+    body::-webkit-scrollbar:hover { width: 0px;border-radius: 0px;background-color: rgba(0, 0, 0, 0);}
+    body::-webkit-scrollbar-thumb:hover {background-color: rgba(0, 0, 0, 0);  border-radius: 0px;}
+    footer p{font-size: x-small;}
+    }

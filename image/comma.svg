@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2021 (64-Bit) -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="0.572843in" height="0.572843in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 175.63 175.63"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <font id="FontID0" horiz-adv-x="691" font-variant="normal" style="fill-rule:nonzero" font-style="normal" font-weight="400">
+	<font-face 
+		font-family="Square721 BT">
+		<font-face-src>
+			<font-face-name name="Square721 BT Roman"/>
+		</font-face-src>
+	</font-face>
+   <missing-glyph><path d="M0 0z"/></missing-glyph>
+   <glyph unicode="‘" horiz-adv-x="324" d="M202 628.999l0 -100.998 -79.9993 0 0 122c0,24.6671 6.83433,43.6649 20.6674,56.999 13.8331,13.3342 33.6671,20.0012 59.3319,20.0012l-0.498897 -42.8343c-12.0019,-1.33228 -20.3329,-4.50141 -25.166,-9.49889 -4.8359,-5.16756 -7.33606,-13.3342 -7.33606,-24.6671l0 -21.0019 33.0009 0z"/>
+  </font>
+  <style type="text/css">
+   <![CDATA[
+    @font-face { font-family:"Square721 BT";font-variant:normal;font-style:normal;font-weight:normal;src:url("#FontID0") format(svg)}
+    .fil0 {fill:#013D79}
+    .fil1 {fill:white}
+    .fnt0 {font-weight:normal;font-size:425.83px;font-family:'Square721 BT'}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <circle class="fil0" cx="87.82" cy="87.82" r="87.82"/>
+  <text x="39.34" y="354.13"  class="fil1 fnt0">‘</text>
+  <text x="-6.65" y="354.13"  class="fil1 fnt0">‘</text>
+ </g>
+</svg>

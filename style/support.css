@@ -1,0 +1,520 @@
+* {
+    font-family: "Roboto", sans-serif;
+
+
+}
+
+body {
+    background-color: white;
+    transition: background-color 0.5s ease;
+}
+
+body::-webkit-scrollbar {
+    width: 7px;
+    border-radius: 7px;
+    background-color: rgb(240, 242, 245);
+    
+}
+
+body::-webkit-scrollbar:hover {
+    width: 7px;
+    border-radius: 7px;
+    background-color: rgb(241, 243, 246);
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 7px;
+}
+
+
+
+
+header {
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+    text-align: center;
+    background-color: rgb(1, 61, 121);
+    list-style: none;
+}
+
+header img.bounce {
+    width: 40px;
+    display: inline-block;
+    animation: bounce 1s ease-in-out infinite;
+    margin-right: 30px;
+    position: relative;
+    top: 10px;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(3px);
+    }
+}
+
+header li {
+    display: inline-block;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(255, 255, 255, 0.9);
+    width: auto;
+    height: auto;
+    padding: 10px 20px;
+    text-align: center;
+
+    transition: font-size 1s, color 1s, transform 4s;
+}
+
+header li:hover {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+header button {
+    border: 2px solid rgba(224, 223, 237, 0.9);
+    color: rgb(160, 160, 160);
+    background-color: rgba(0, 0, 0, 0);
+    float: right;
+    position: relative;
+    top: 10px;
+    right: 5%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: medium;
+    font-weight: bolder;
+    transition: background-color 1s, color 1s, transform 4s;
+}
+
+header button:hover {
+    background-color: rgb(37, 144, 242);
+    color: white;
+}
+
+
+
+/* next line */
+
+
+
+div.body{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    /* background-image: url(./image/Free_Vector___Blue_brush_stroke_watercolor_design-removebg-preview.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:300px; */
+}
+
+div.body div.image{
+    width: 45%;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+    left: 5%;
+    /* border: 1px solid red; */
+    float: left;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+div.body div.image img{
+    width: 100%;
+}
+div.body div.content{
+    width: 45%;
+    height: 500px;
+    overflow: hidden;
+    /* border: 1px solid green; */
+    float: left;
+    position: relative;
+    left: 5%;
+    text-align: right;
+}
+div.body div.content h1{
+    width: 100%;
+    font-size: 50px;
+    color: rgb(1, 61, 121);
+    font-weight: bolder;
+    margin-top: 100px;
+}
+div.body div.content h3{
+    font-size: x-large;
+    color: rgb(37, 144, 242);
+    font-weight: bolder;
+
+}
+div.body div.content p{
+    font-size: small;
+    font-weight: bolder;
+    line-height: 30px;
+    color: rgba(0, 0, 0, 0.8);
+    width: 90%;
+    position: relative;
+    left: 10%;
+
+}
+
+
+
+
+/* line contact float */
+
+nav.contact{
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+    background-color: rgb(1, 61, 121);
+    box-shadow: 0px 5px 10px 0px rgba(60, 60, 60, 0.2);
+    position: sticky;
+    left: 93%;
+   top: 85%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    overflow: hidden;
+    z-index: 4;
+}
+nav.contact i.fa.fa{
+    font-size: xx-large;
+    margin: 0;
+}
+
+
+
+
+
+
+        /* line next */
+
+
+
+
+
+div.donate{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+
+}
+div.donate button{
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    width: 28%;
+    position: relative;
+    left: 5%;
+    height: 350px;
+    box-shadow: 0px 7px 14px 0px rgba(100, 100, 100, 0.2);
+    overflow: hidden;
+    float: left;
+    margin: 25px 0px;
+    border-radius: 30px;
+    text-align: center;
+    transition: background-color 1s, color 1s, transform 4s;
+}
+div.donate button:hover{
+    background-color: rgb(37, 144, 242);
+    color: white;
+
+}
+div.donate button:hover div.content h2{
+    color: white;
+}
+div.donate button:hover div.content p{
+    color: white;
+}
+div.donate div.content{
+    width: 100%;
+    height: 350px;
+}
+div.donate  button.sec{
+    left: 8%;
+}
+div.donate button.third{
+    left: 11%;
+}
+div.donate div.content img{
+    width: 100px;
+    margin-top: 60px;
+    animation: bounces 1s ease-in-out infinite;
+}
+
+div.donate div.content h2{
+    margin-top: 40px;
+    width: 80%;
+    position: relative;
+    left: 10%;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.8);
+}
+div.donate div.content p{
+    width: 60%;
+    position: relative;
+    left: 20%;
+    text-align: center;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.6);
+
+}
+
+
+
+
+
+
+
+
+        /* line next */
+
+
+
+
+div.trans{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+div.trans div.details{
+    text-align: center;
+}
+div.trans div.details h3{
+    font-size: large;
+    font-weight: bolder;
+    margin-top: 50px;
+    color: rgb(1, 61, 121);
+}
+div.trans div.details h2{
+    font-size: xx-large;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.8);
+}
+div.trans div.details p{
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+
+
+div.trans div#local{
+    display: none;
+    transition: display 1s, opacity 1s, transform 4s;
+}
+div.trans div#domiliciary{
+    display: none;
+    transition: display 1s, opacity 1s, transform 4s;
+}
+
+div.trans div#containers{
+    display: none;
+    transition: display 1s, opacity 1s, transform 4s;
+}
+
+div.trans section#method{
+    width: 40%;
+    height: 100px;
+    /* border: 2px solid rgb(234, 235, 236); */
+   position: relative;
+    left: 6%;
+    margin-top: 20px;
+   
+    float: left;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: width 0.3s;
+}
+div.trans section#method:nth-child(even){
+    left: 12%;
+}
+div.trans section#method button{
+    width: 100%;
+    height:100px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: left;
+    border: none;
+}
+div.trans section#method div.head{
+    width: 100%;
+    height: 80px;
+    overflow: none;
+    border-bottom: 1px solid rgb(234, 235, 236);
+}
+div.trans section#method div.head nav{
+    width: 40px;
+    height: 40px;
+    overflow: none;
+    margin: 15px 5%;
+    border: none;
+    border-radius: 20px;
+    float: left;
+}
+div.trans section#method div.head nav img.main{
+    width: 100%;
+    z-index: 1;
+}
+div.trans section#method div.head nav img.sub{
+    width: 50%;
+    position: relative;
+    top: -70%;
+    left: 70%;
+    z-index: 2;
+    border-radius: 20px;
+}
+div.trans section#method div.head h2{
+    width: 50%;
+    float: left;
+    font-size: large;
+    font-weight: bolder;
+    position: relative;
+    top: 10px;
+    text-align: center;
+    
+}
+div.trans section#method div.head span{
+   float: right;
+   font-size: small;
+   position: relative;
+   top: 30px;
+   right: 20px;
+   color: rgb(9, 206, 140);
+}
+div.trans section#method p{
+    position: relative;
+    left: 5%;
+    top: 10px;
+    color: #888;
+    line-height: 25px;
+    font-size: small;
+    text-align: center;
+}
+div.trans section#method p span{
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+        /* line next */
+
+
+footer{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    list-style: none;
+    /* justify-content: center;
+    align-items: center;
+    display: flex; */
+    text-align: center;
+   
+}
+footer img.bounces{
+    width: 200px; 
+    display: inline-block;
+    animation: bounces 1s ease-in-out infinite;
+}
+@keyframes bounces {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+}
+footer a{
+    margin-right: 5%;
+    text-decoration: none;
+}
+footer li{
+    
+    color: rgba(0, 0, 0, 0.8);
+    font-size: small;
+    font-weight: bolder;
+    display: inline-block;
+    position: relative;
+    left: 5%;
+    top: -75px;
+    margin-right: 5%;
+    text-decoration: none;
+}
+footer li:last-child{
+    margin-right: 0px;
+}
+footer p{
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    display: block;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.8);
+    border-top: 2px solid rgba(1, 61, 121, 0.5);
+    margin-top: 50px;
+    padding: 10px 0px 0px;
+}
+footer p img{
+    width: 60px;
+    margin-left: 10px;
+}
+
+@media screen and (max-width:1200px){
+    div.donate button,div.donate button.sec,div.donate button.third{width: 50%;left: 25%;float: none;}
+    div.body div.image{width: 100%;height: 200px;left: 0%;}
+    div.body div.content{width: 100%;height: 250px;text-align: center;margin-bottom: 100px;left: 0%;}
+    div.body div.image img{width: 50%;}
+    div.body div.content h1{margin-top: 20px; width: 90%;position: relative;left: 5%;}
+    div.body div.content h3{width: 90%;position: relative;left: 5%;}
+    div.body div.content p{width: 90%; left: 5%;}
+}
+@media screen and (max-width:1000px){
+    div.donate button,div.donate button.sec,div.donate button.third{width: 70%;left: 15%;}
+    div.trans section#method,div.trans section#method:nth-child(even){width: 50%;left: 25%;float: none;}
+    
+
+}
+@media screen and (max-width:800px){
+    div.donate button,div.donate button.sec,div.donate button.third{width: 80%;left: 10%;}
+    div.body div.content h1{font-size: x-large;}
+    div.body div.content h3{font-size: large;}
+    div.body div.content p{font-size: x-small;}
+    div.body div.content{margin-bottom: 0px;}
+    footer li{display: block;position: relative;top: 20px;margin: 0px;left: 0px;line-height: 30px;}
+    footer img.bounces{top: 10px;}
+    div.trans section#method,div.trans section#method:nth-child(even){width: 70%;left: 15%;float: none;}
+    
+}
+@media screen and (max-width:600px){
+    header li {font-size: x-small;padding: 10px 10px;}
+    div.donate button,div.donate button.sec,div.donate button.third{width: 90%;left: 5%;}
+    div.trans section#method,div.trans section#method:nth-child(even){width: 90%;left: 5%;float: none;}
+    
+    
+}
+@media screen and (max-width:500px){
+    div.donate button,div.donate button.sec,div.donate button.third{width: 100%;left: 0%;}
+    body::-webkit-scrollbar { width: 0px;border-radius: 0px;background-color: rgba(0, 0, 0, 0);}
+    body::-webkit-scrollbar:hover { width: 0px;border-radius: 0px;background-color: rgba(0, 0, 0, 0);}
+    body::-webkit-scrollbar-thumb:hover {background-color: rgba(0, 0, 0, 0);  border-radius: 0px;}
+    footer p{font-size: x-small;}
+    
+}

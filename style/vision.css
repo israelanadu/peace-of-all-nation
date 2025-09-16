@@ -1,0 +1,431 @@
+* {
+    font-family: "Roboto", sans-serif;
+
+
+}
+
+body {
+    background-color: white;
+    transition: background-color 0.5s ease;
+}
+
+body::-webkit-scrollbar {
+    width: 7px;
+    border-radius: 7px;
+    background-color: rgb(240, 242, 245);
+    
+}
+
+body::-webkit-scrollbar:hover {
+    width: 7px;
+    border-radius: 7px;
+    background-color: rgb(241, 243, 246);
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 7px;
+}
+
+
+
+
+header {
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+    text-align: center;
+    background-color: rgb(233, 233, 247);
+    list-style: none;
+}
+
+header img.bounce {
+    width: 40px;
+    display: inline-block;
+    animation: bounce 1s ease-in-out infinite;
+    margin-right: 30px;
+    position: relative;
+    top: 10px;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(3px);
+    }
+}
+
+header li {
+    display: inline-block;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.8);
+    width: auto;
+    height: auto;
+    padding: 10px 20px;
+    text-align: center;
+
+    transition: font-size 1s, color 1s, transform 4s;
+}
+
+header li:hover {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+header button {
+    border: 2px solid rgba(224, 223, 237, 0.9);
+    color: rgb(160, 160, 160);
+    background-color: rgba(0, 0, 0, 0);
+    float: right;
+    position: relative;
+    top: 10px;
+    right: 5%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: medium;
+    font-weight: bolder;
+    transition: background-color 1s, color 1s, transform 4s;
+    display: none;
+    width: 50px;
+}
+
+header button:hover {
+    background-color: rgb(37, 144, 242);
+    color: white;
+}
+
+                /* submenu */
+
+nav.bar{
+    width: 100%;
+    height: auto;
+    list-style: none;
+    background-color: rgb(233, 233, 247);
+    display: none;
+}
+nav.bar a{
+    color: rgba(0, 0, 0, 0.8);
+    text-decoration: none;
+
+}
+nav.bar a li{
+    width: 90%;
+    height: auto;
+    padding: 10px 0px;
+    font-size: small;
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+    left: 5%;
+}
+
+
+
+
+
+/* next line */
+
+
+
+div.body {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background-image: url(./image/Illustration\ vector\ graphic\ cartoon\ character\ of\ business\ opportunity\ vision\ mission.jpeg);
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-position-x: 700px;
+    background-position-y: 50px;
+    background-size: 400px;
+}
+
+div.body div.content {
+    width: 100%;
+    height: 500px;
+    /* background-color: rgba(244, 243, 250, 0.7); */
+    overflow: hidden;
+    /* text-align: center; */
+
+}
+
+div.body div.content img {
+    width: 150px;
+    margin-top: 50px;
+    margin-bottom: -40px;
+}
+
+div.body div.content h1 {
+    width: 90%;
+    position: relative;
+    font-size: 60px;
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: bolder;
+    left: 5%;
+    margin-top: 100px;
+}
+
+div.body div.content h1 span {
+    color: rgb(1, 174, 238);
+    /* color: rgb(1, 61, 121); */
+}
+
+div.body div.content p {
+    position: relative;
+    width: 100%;
+    font-size: medium;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+div.body div.content button {
+    width: 150px;
+    height: 45px;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(0, 0, 0, 0.5);
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: medium;
+    border-radius: 10px;
+    border: none;
+    position: relative;
+    margin: 0px 10px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    transition: background-color 1s, color 1s, border 1s, transform 4s;
+}
+
+div.body div.content button.first {
+    border: 1px solid rgb(1, 61, 121);
+    color: rgb(1, 61, 121);
+}
+
+div.body div.content button:hover {
+    background-color: rgb(1, 174, 238);
+    color: white;
+    border: none;
+}
+
+div.body div.content button.first:hover {
+    background-color: rgb(1, 61, 121);
+    color: white;
+
+}
+
+/* line vision-sharing */
+
+
+div.vision_share{
+    width: 96%;
+    height: auto;
+    background-color: white;
+    position: relative;
+    left: 2%;
+    margin: 40px 0px;
+    border-radius: 20px;
+    box-shadow: 3px 1px 6px 1px rgba(100, 100, 100, 0.2);
+}
+div.vision_share p{
+    width: 100%;
+    padding: 50px 0px 10px;
+    text-align: center;
+    color: rgb(1, 174, 238);
+    font-size: small;
+    font-weight: bolder;
+    /* margin-top: 50px; */
+}
+div.vision_share h3{
+    width: 100%;
+    padding: 10px 0px;
+    margin-bottom: 70px;
+    font-size: xx-large;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.7);
+    text-align: center;
+}
+div.vision_share div.container{
+    width: 100%;
+    height: auto;
+    margin-top: 20px 0px;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+div.vision_share div.container section{
+    width: 40%;
+    position: none;
+    position: relative;
+    right: -5%;
+    top:5%;
+    height: auto;
+    float: left;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    z-index: 4;
+    margin: 10px 0px;
+
+}
+div.vision_share div.container section nav.img{
+    position: relative;
+    top: 90%;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 300px;
+    float: left;
+    margin: 0;
+    background-color: rgb(1, 61, 121);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+div.vision_share div.container nav.img img{
+    width: 80%;
+    margin: 0;
+}
+div.vision_share div.container div.content{
+    width: 45%;
+    height: auto;
+    float: right;
+    position: relative;
+    left: -5%;
+    background-color: rgba(0, 0, 0, 0);
+    overflow: hidden;
+    margin: 10px 0px;
+}
+
+div.vision_share div.container div.content h2{
+    width: 100%;
+    height: auto;
+    font-size: large;
+    font-weight: bolder;
+    color: rgb(1, 51, 100);
+    text-align: left;
+    padding: 20px 0px 10px;
+    
+}
+div.vision_share div.container div.content p{
+    width: 100%;
+    height: auto;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.6);
+    text-align: justify;
+    padding: 10px 0px;
+    position: relative;
+    left: 0%;
+    line-height: 30px;
+}
+
+
+
+/* line next */
+
+
+
+
+footer{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    list-style: none;
+    /* justify-content: center;
+    align-items: center;
+    display: flex; */
+    text-align: center;
+   
+}
+footer img.bounces{
+    width: 200px; 
+    display: inline-block;
+    animation: bounces 1s ease-in-out infinite;
+}
+@keyframes bounces {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+}
+footer a{
+    margin-right: 5%;
+    text-decoration: none;
+}
+footer li{
+    
+    color: rgba(0, 0, 0, 0.8);
+    font-size: small;
+    font-weight: bolder;
+    display: inline-block;
+    position: relative;
+    left: 5%;
+    top: -75px;
+    margin-right: 5%;
+    text-decoration: none;
+}
+footer li:last-child{
+    margin-right: 0px;
+}
+footer p{
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    display: block;
+    font-size: small;
+    font-weight: bolder;
+    color: rgba(0, 0, 0, 0.8);
+    border-top: 2px solid rgba(1, 61, 121, 0.5);
+    margin-top: 50px;
+    padding: 10px 0px 0px;
+}
+footer p img{
+    width: 60px;
+    margin-left: 10px;
+}
+
+@media screen and (max-width:1100px){
+    div.vision_share div.content{width: 80%;left: 10%;}
+}
+@media screen and (max-width:800px){
+    div.body div.content h1{width: 70%;left: 15%;}
+    footer li{display: block;position: relative;top: 20px;margin: 0px;left: 0px;line-height: 30px;}
+    footer img.bounces{top: 10px;}
+    div.vision_share div.container{justify-content: none;align-items: none;display: block;}
+    div.vision_share div.container section,div.vision_share div.container div.content{float: none; width: 90%;left: 5%;right: 0%;margin: 0px;}
+    
+}
+@media screen and (max-width:600px){
+    div.vision_share p{font-size: x-small;}
+    div.vision_share h3{font-size: x-large;}
+    header li {font-size: x-small;padding: 10px 10px;}
+    div.body div.content h1{width: 90%;left: 5%; font-size: 45px; text-align: center;}
+    div.vision_share div.content{width: 90%;left: 5%;}
+}
+@media screen and (max-width:500px){
+    body::-webkit-scrollbar { width: 0px;border-radius: 0px;background-color: rgba(0, 0, 0, 0);}
+    body::-webkit-scrollbar:hover { width: 0px;border-radius: 0px;background-color: rgba(0, 0, 0, 0);}
+    body::-webkit-scrollbar-thumb:hover {background-color: rgba(0, 0, 0, 0);  border-radius: 0px;}
+    footer p{font-size: x-small;}
+    div.vision_share div.content{width: 96%;left: 2%;}
+    div.vision_share div.container div.content h2{font-size: medium;}
+    div.vision_share div.container div.content p{font-size: x-small;}
+}
+
+
+@media screen and (max-width:400px){ 
+    div.vision_share h3{font-size: large;}
+    header button{display: block;}
+    header li {display: none;}
+    header img.bounce{margin-right: 0px;left: 5%;}
+    header{text-align: left;}
+}
